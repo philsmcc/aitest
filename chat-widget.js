@@ -9,7 +9,7 @@
 (function() {
     'use strict';
 
-    // Configuration - Update these values for your setup
+    // Configuration - Update these values for your setups
     const CONFIG = {
         // Your Open WebUI instance URL
         openWebUIUrl: 'http://108.178.153.147:80',
