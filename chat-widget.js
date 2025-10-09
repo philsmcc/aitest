@@ -1,7 +1,7 @@
 /**
  * Open WebUI Chat Widget
  * A simple, embeddable chat widget that connects to Open WebUI API
- * 
+ *  
  * Usage: Include this script in your website and it will automatically
  * create a floating chat button and popup interface.
  */
